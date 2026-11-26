@@ -1,6 +1,6 @@
-b1e218fc5bf8292bb95d7e2b834373ce *DESCRIPTION
-c3f33ed8c43dca6b1bc1fa034a7ff715 *NAMESPACE
-3facf7afd20791dc63faba195bc24d8e *NEWS.md
+204d41e04468c59d126043a47b57d2c5 *DESCRIPTION
+d76118098176781f28d7dd927f7999f5 *NAMESPACE
+61388100b6e639d7eaba49bfd7c65475 *NEWS.md
 9febb2b2558d369a23b6bd67e725ae7a *R/bib-ggtree.R
 557ec2e2f33754fcc8377e3fa85ad3b3 *R/bib-knownledge.R
 682f42e3d30c889437c9bee3f20f36f9 *R/biorxiv.R
@@ -14,7 +14,7 @@ cf0972b0a7e5871d842591924b3e97a0 *R/download.R
 dd18210a0d03b255d8fcd604bee57621 *R/list.R
 df6f4dc6ff7c1319d40e6bc79a37bffc *R/load-orgdb.r
 d8f9c40e968199922d9b120283c1fd5a *R/matrix-utils.R
-8e61144850bce1fc9c1161357117dcf8 *R/os.R
+4e89afe530c2ce271902c75d63b80d2d *R/os.R
 8c5ba9e3ca9ff581a77ae747b49fe74e *R/parse_ratio.R
 484a50e48dadf9de03fd3862b56dc1dd *R/pkg-utils.R
 1ac93d94e3f802de0cd293a9751cd53f *R/quiet.r
@@ -67,7 +67,7 @@ e466736a3f7bdcae574a14c399d36520 *man/show_in_excel.Rd
 22b0ceae7ebb26e8cba16dfa3495f124 *man/str-extract.Rd
 ee72764f9a9b9ac697829e327c06b145 *man/str-starts-ends.Rd
 ff880ab1d2c36439b383fa3e9f75e916 *man/str_wrap.Rd
-aa492f4c499a5da927d9fc4b9c97aab3 *man/user_dir.Rd
+7509c03c09078551703a7b82c052989d *man/user_dir.Rd
 1c2bf78bfb7ccdfb472aebaf8cddbf55 *man/yread.Rd
 f849c9b93ab305daea0fbb2084a830df *man/yulab-cache.Rd
 29845f48b7194470367c623b704b9cf9 *man/yulab-message.Rd
@@ -78,4 +78,5 @@ a4cc960ea1ca60075970eb7923df396c *tests/testthat.R
 eafd7d9030d2bd8e43d97206aa4c475b *tests/testthat/test-concat.R
 c8f6b7f598bd9bd2056530d002bac17d *tests/testthat/test-download.R
 6b9af5d566b8bf3d16330d4f4b4d7f5f *tests/testthat/test-error-utils.R
+5b7293387acc0da27fc4d1cadc651d1c *tests/testthat/test-user_dir.R
 772618f20ab0addf9310247e5a7dea35 *tests/testthat/test-utils.R
